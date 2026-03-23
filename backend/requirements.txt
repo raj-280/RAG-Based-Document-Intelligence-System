@@ -1,0 +1,37 @@
+# ── Web Framework ──────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+
+# ── Data Validation ────────────────────────────
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# ── Config ─────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── Document Parsing ───────────────────────────
+PyMuPDF>=1.23.0          # Fast PDF text/image extraction
+pdfplumber>=0.10.0       # Structured PDF table extraction
+pytesseract>=0.3.10      # OCR fallback for scanned PDFs
+Pillow>=10.0.0           # Image handling for OCR pipeline
+openpyxl>=3.1.0          # Excel (.xlsx) reading
+pandas>=2.0.0            # Excel/CSV dataframe processing
+
+# ── Embeddings & Reranking ─────────────────────
+sentence-transformers>=2.6.0   # BGE embedder + BGE reranker (CrossEncoder)
+torch>=2.0.0                   # PyTorch CPU backend for sentence-transformers
+transformers>=4.38.0           # HuggingFace model loading
+
+# ── Vector Store ───────────────────────────────
+pinecone-client>=3.0.0   # Pinecone v3 SDK (grpc optional)
+
+# ── Sparse Retrieval ───────────────────────────
+rank-bm25>=0.2.2         # BM25Okapi sparse retrieval
+
+# ── LLM Clients ────────────────────────────────
+groq>=0.5.0              # Groq API client (LLaMA 3.1 free tier)
+google-generativeai>=0.5.0  # Gemini fallback
+
+# ── Utilities ──────────────────────────────────
+numpy>=1.26.0

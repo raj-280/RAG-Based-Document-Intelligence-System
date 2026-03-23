@@ -1,0 +1,10 @@
+venv
+.env
+logs
+myvenv
+__pycache__
+*.pyc
+data
+# ignore all env files everywhere
+.env
+**/.env
